@@ -2,27 +2,27 @@ Welcome to the Grafana-Dashboard-Generator wiki!
 
 This app lets you automatically generate cumulative metrics and individual metrics for any Jmeter script. The app automatically parses the script and creates necessary JSON data objects in the file to create the dashboard JSON file.
 
-The following metrics are included for each individual HTTPSampler:
-1. percentile90 (response time)
-2. failure (transactions failed per interval)
-3. success (transactions passed per interval)
+**The following metrics are included for each individual HTTPSampler:**
+1. percentile90 (response time)<br>
+2. failure (transactions failed per interval)<br>
+3. success (transactions passed per interval)<br>
 
-The following metrics are included for the cumulative metric group:
-1. percentile90 (response time per interval)
-2. meanActiveThreads
-3. TotalTPS (Sum of Transactions Per Second of all transactions in the test plan per interval)
-4. failure (Sum of failures in the test per interval);
+**The following metrics are included for the cumulative metric group:**<br>
+1. percentile90 (response time per interval)<br>
+2. meanActiveThreads<br>
+3. TotalTPS (Sum of Transactions Per Second of all transactions in the test plan per interval)<br>
+4. failure (Sum of failures in the test per interval);<br>
 
-How to use the app:
-1. Download the GenerateDashboard.jar file
-2. Copy it into any directory.
+**How to use the app:**<br>
+1. Download the GenerateDashboard.jar file<br>
+2. Copy it into any directory.<br>
 
-java -jar GenerateDashboard.jar<br>
-1.Enter a name for the Grafana dashboard:<br>
+`java -jar GenerateDashboard.jar`<br>
+`1.Enter a name for the Grafana dashboard:`<br>
 AuthIDService<br>
-2.Enter output file path (Example: /var/tmp/ on Linux OR like C:\tmp\output\ on Windows):<br>
+`2.Enter output file path (Example: /var/tmp/ on Linux OR like C:\tmp\output\ on Windows):`<br>
 /var/tmp/<br>
-3.Enter path of script(example: /var/tmp/test.jmx in Linux OR like C:\tmp\test.jmx in Windows):<br>
+`3.Enter path of script(example: /var/tmp/test.jmx in Linux OR like C:\tmp\test.jmx in Windows):`<br>
 /Jmeter/ius-prf-tax-medium-risk.jmx<br>
 Selected Script = /Jmeter/ius-prf-tax-medium-risk.jmx<br>
 Parsing the Jmeter script and looking for all HTTP transactions...<br>
@@ -58,6 +58,4 @@ The dashboard will contain the following transactions<br>
 29.lookupTAXIdentifier<br>
 Dashboard file successfully generated /var/tmp/AuthIDService.jason
 
-
-
-Once the file is generated, launch grafana (like: localhost:<blahPort>/Grafana/) and click the "Import" button in the Dashboard dropdown. Select the generated JSON file and enjoy!!
+**_Once the file is generated, launch grafana (like: localhost:<blahPort>/Grafana/) and click the "Import" button in the Dashboard dropdown. Select the generated JSON file and enjoy!!_**
