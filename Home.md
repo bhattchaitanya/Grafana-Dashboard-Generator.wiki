@@ -2,7 +2,7 @@ Welcome to the Grafana-Dashboard-Generator wiki!
 
 This app lets you automatically generate cumulative metrics and individual metrics for any Jmeter script. The app automatically parses the script and creates necessary JSON data objects in the file to create the dashboard JSON file.
 
-**The following metrics are included for each individual HTTPSampler:**
+**The following metrics are included for each individual HTTPSampler:**<br>
 1. percentile90 (response time)<br>
 2. failure (transactions failed per interval)<br>
 3. success (transactions passed per interval)<br>
