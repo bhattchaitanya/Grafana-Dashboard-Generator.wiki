@@ -61,3 +61,4 @@ Dashboard file successfully generated /var/tmp/AuthIDService.jason
 
 **_Once the file is generated, launch grafana (like: localhost:<blahPort>/Grafana/) and click the "Import" button in the Dashboard dropdown. Select the generated JSON file and enjoy!!_**
 
+> Note: The default resolution of the Grafana graph is 1hour. But you can easily change it once the dashboard file is loaded in Grafana.
