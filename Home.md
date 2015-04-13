@@ -1,6 +1,6 @@
 Welcome to the Grafana-Dashboard-Generator wiki!
 
-This app lets you automatically generate cumulative metrics and individual metrics for any Jmeter script. The app automatically parses the script and creates necessary JSON data objects in the file to create the dashboard JSON file.
+This app lets you automatically generate a Grafana dasbhoard with cumulative metrics and individual metrics for any Jmeter script. The app automatically parses the script and creates necessary JSON data objects in the file to create the dashboard JSON file. Each dashboard panel with have a auto generated query to influxdb.
 
 **The following metrics are included for each individual HTTPSampler:**<br>
 1. percentile90 (response time)<br>
@@ -17,7 +17,7 @@ This app lets you automatically generate cumulative metrics and individual metri
 1. Download the GenerateDashboard.jar file<br>
 2. Copy it into any directory.<br>
 
-**Run the command as following:**<br>
+**Run the command as shown in the example:**<br>
 `java -jar GenerateDashboard.jar`<br>
 `1.Enter a name for the Grafana dashboard:`<br>
 AuthIDService<br>
@@ -60,5 +60,7 @@ The dashboard will contain the following transactions<br>
 Dashboard file successfully generated /var/tmp/AuthIDService.jason
 
 **_Once the file is generated, launch grafana (like: localhost:<blahPort>/Grafana/) and click the "Import" button in the Dashboard dropdown. Select the generated JSON file and enjoy!!_**
+![image](https://cloud.githubusercontent.com/assets/7585681/7110874/5a74204a-e16d-11e4-883b-8e7f0e5d8456.png)
 
-> Note: The default resolution of the Grafana graph is 1hour. But you can easily change it once the dashboard file is loaded in Grafana.
+This is an auto generated Grafana dashboard using this tool:
+![image](https://cloud.githubusercontent.com/assets/7585681/7110890/917f3ebc-e16d-11e4-8ff1-1d49fd7e8018.png)
